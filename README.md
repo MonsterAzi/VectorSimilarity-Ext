@@ -1,6 +1,6 @@
 # Character Similarity Analysis for SillyTavern (v1.4.2)
 
-This extension provides advanced semantic analysis tools for your SillyTavern character library. By leveraging text embeddings, it allows users to quantify character uniqueness, find semantically similar characters, perform conceptual searches, and predict character ratings based on personal preferences using machine learning.
+This extension provides advanced semantic analysis tools for your SillyTavern character library. By leveraging vector embeddings, it allows users to quantify character uniqueness, find semantically similar characters, perform conceptual searches, and predict character ratings based on personal preferences using machine learning. It uses the KoboldCPP API.
 
 ## Features
 
